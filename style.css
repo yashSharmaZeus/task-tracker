@@ -1,0 +1,112 @@
+body {
+    background: #000000;
+    color: #FFF;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#task-add {
+    cursor: pointer;
+    color: #FFF;
+    background: #74cc5e;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 50px;
+    font-size: large;
+}
+
+#task-add:hover {
+    scale: 1.2;
+    transition-duration: 100ms;
+}
+
+.new-task-container {
+    border: 2px solid #2c2c2c;
+    border-radius: 20px;
+    background: #2e2e2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.new-task-container input {
+    height: 40px;
+    font-size: large;
+}
+
+.container {
+    margin-top: 10px;
+    border: 2px solid #555555;
+    border-radius: 20px;
+    background: #2e2e2e;
+    min-height: 80vh;
+    scroll-behavior: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.task {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid #555555;
+    background: #3a3a3a;
+    width: 40%;
+    min-width: 300px;
+    align-items: center;
+    font-size: large;
+}
+
+.task:hover {
+    background: #585858;
+    transition-duration: 100ms;
+}
+
+.task input {
+    background: #ff8080;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    font-size: large;
+}
+
+.task input:hover {
+    scale: 1.2;
+    cursor: pointer;
+    background: #ff3535;
+    transition-duration: 100ms;
+
+}
+
+.task-detail {
+    width: 80%;
+}
+
+.task-detail p {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.completed {
+    border: 2px solid #74cc5e;
+}
+
+.completed p, .completed h3{
+    text-decoration: line-through;
+    color: #79ff8d;
+}
+
+#task-status {
+    font-size: large;
+}
